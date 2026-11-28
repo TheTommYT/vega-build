@@ -1,2 +1,1 @@
-"# vega-build" 
 # vega-build
